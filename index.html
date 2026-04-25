@@ -9,7 +9,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <title>Art | Creative Portfolio Showcase</title>
+    <title>Art | Creative Web Developer Portfolio</title>
   </head>
   <body>
     <nav>
@@ -20,16 +20,17 @@
         </label>
         <input type="checkbox" name="check" id="check" />
         <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Resume</a></li>
-          <li><a href="#">Portfolio</a></li>
-          <li><a href="#">Contact</a></li>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
     </nav>
-    <section class="section">
-      <div class="section__container">
+
+    <header class="section" id="home">
+      <div class="section__container hero__container">
         <div class="content">
           <p class="subtitle">HELLO</p>
           <h1 class="title">
@@ -38,8 +39,7 @@
           <p class="description">
             Welcome to my web developer portfolio! I'm Art, a skilled and
             creative web developer with a passion for creating beautiful,
-            responsive, and user-friendly websites. I've worked on a variety of
-            web projects, ranging from personal blogs to e-commerce platforms.
+            responsive, and user-friendly websites.
           </p>
           <div class="action__btns">
             <button class="hire__me">Hire Me</button>
@@ -50,6 +50,148 @@
           <img src="assets/profile.jpg" alt="profile" />
         </div>
       </div>
+    </header>
+
+    <section class="section" id="about">
+        <div class="section__container about__grid">
+            <div class="about__image">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800" alt="about" />
+            </div>
+            <div class="about__content">
+                <p class="subtitle">MY STORY</p>
+                <h2 class="section__header" style="text-align: left; margin-bottom: 1rem;">About <span>Me</span></h2>
+                <p class="description">
+                    With over 5 years of experience in digital craftsmanship, I blend technical excellence with creative vision. I don't just build websites; I create digital experiences that resonate with users and drive results for businesses.
+                </p>
+                <p class="description">
+                    My journey started with a simple "Hello World" and has evolved into mastering complex full-stack ecosystems. I believe in clean code, intuitive design, and continuous learning.
+                </p>
+                <button class="hire__me">Learn More</button>
+            </div>
+        </div>
     </section>
+
+    <section class="section" id="skills">
+        <div class="section__container">
+            <p class="subtitle">WHAT I DO</p>
+            <h2 class="section__header">My <span>Expertise</span></h2>
+            <div class="skills__grid">
+                <div class="skill__card">
+                    <i class="ri-html5-fill"></i>
+                    <h4>Frontend Dev</h4>
+                    <p>React, Next.js, Tailwind</p>
+                </div>
+                <div class="skill__card">
+                    <i class="ri-code-s-slash-line"></i>
+                    <h4>Backend Dev</h4>
+                    <p>Node.js, Python, SQL</p>
+                </div>
+                <div class="skill__card">
+                    <i class="ri-layout-4-fill"></i>
+                    <h4>UI/UX Design</h4>
+                    <p>Figma, Adobe XD</p>
+                </div>
+                <div class="skill__card">
+                    <i class="ri-smartphone-line"></i>
+                    <h4>Mobile Dev</h4>
+                    <p>React Native, Flutter</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="portfolio">
+        <div class="section__container">
+            <p class="subtitle">RECENT WORK</p>
+            <h2 class="section__header">Featured <span>Projects</span></h2>
+            <div class="portfolio__grid">
+                <div class="portfolio__card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600" alt="project" />
+                    <div class="portfolio__overlay">
+                        <h4>E-Commerce Pro</h4>
+                        <p>Web Development / Next.js</p>
+                    </div>
+                </div>
+                <div class="portfolio__card">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600" alt="project" />
+                    <div class="portfolio__overlay">
+                        <h4>SaaS Dashboard</h4>
+                        <p>UI Design / React</p>
+                    </div>
+                </div>
+                <div class="portfolio__card">
+                    <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&q=80&w=600" alt="project" />
+                    <div class="portfolio__overlay">
+                        <h4>Social App</h4>
+                        <p>Mobile App / Flutter</p>
+                    </div>
+                </div>
+                <div class="portfolio__card">
+                    <img src="https://images.unsplash.com/photo-1454165833767-131438959b21?auto=format&fit=crop&q=80&w=600" alt="project" />
+                    <div class="portfolio__overlay">
+                        <h4>Agency Website</h4>
+                        <p>Branding / Web Design</p>
+                    </div>
+                </div>
+                <div class="portfolio__card">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&q=80&w=600" alt="project" />
+                    <div class="portfolio__overlay">
+                        <h4>Fitness Tracker</h4>
+                        <p>Web App / TypeScript</p>
+                    </div>
+                </div>
+                <div class="portfolio__card">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=600" alt="project" />
+                    <div class="portfolio__overlay">
+                        <h4>Portfolio Theme</h4>
+                        <p>Open Source / CSS</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <div class="section__container">
+            <p class="subtitle">GET IN TOUCH</p>
+            <h2 class="section__header">Contact <span>Me</span></h2>
+            <div class="contact__container">
+                <form class="contact__form">
+                    <input type="text" placeholder="Your Name" required />
+                    <input type="email" placeholder="Your Email" required />
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="hire__me">Send Message</button>
+                </form>
+                <div class="contact__info">
+                    <h3>Let's talk about your next project</h3>
+                    <p class="description">I'm currently available for freelance work and full-time positions. If you have a project that needs some creative injection, I'd love to hear from you.</p>
+                    <div class="contact__details">
+                        <div class="contact__item">
+                            <i class="ri-mail-fill"></i>
+                            <span>hello@artportfolio.com</span>
+                        </div>
+                        <div class="contact__item">
+                            <i class="ri-phone-fill"></i>
+                            <span>+1 234 567 890</span>
+                        </div>
+                        <div class="contact__item">
+                            <i class="ri-map-pin-fill"></i>
+                            <span>San Francisco, CA</span>
+                        </div>
+                    </div>
+                    <div class="social__links">
+                        <a href="#"><i class="ri-github-fill"></i></a>
+                        <a href="#"><i class="ri-linkedin-box-fill"></i></a>
+                        <a href="#"><i class="ri-twitter-fill"></i></a>
+                        <a href="#"><i class="ri-instagram-fill"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Art. All rights reserved.</p>
+    </footer>
   </body>
 </html>
